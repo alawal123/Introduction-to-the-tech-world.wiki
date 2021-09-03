@@ -169,6 +169,10 @@ Learn:
 * Go
 * R
 
-11. Freelance: Make money ($$££) REMOTELY  with tech skills. 
+11. Freelance: Make money in ($$££) REMOTELY  with tech skills. 
 
- [Upload your profile](https://www.upwork.com/ppc/?utm_source=google&utm_campaign=SEM_GGL_INTL_Brand_Marketplace_Core_Exact&utm_medium=cpc&utm_content=127046207415&utm_term=upwork&campaignid=14489804342&matchtype=e&device=c&gclid=CjwKCAjwj8eJBhA5EiwAg3z0m968Co1ugEVSsHNq81C0g5O1_axjWgLK2j43RImfVEugTRAtprFutRoCTc4QAvD_BwE)
+*  [Upload your profile](https://www.upwork.com/ppc/?utm_source=google&utm_campaign=SEM_GGL_INTL_Brand_Marketplace_Core_Exact&utm_medium=cpc&utm_content=127046207415&utm_term=upwork&campaignid=14489804342&matchtype=e&device=c&gclid=CjwKCAjwj8eJBhA5EiwAg3z0m968Co1ugEVSsHNq81C0g5O1_axjWgLK2j43RImfVEugTRAtprFutRoCTc4QAvD_BwE)
+
+* [Tutorial](https://www.youtube.com/watch?v=dvKGiNymrto)
+
+* [Tutorial 2](https://www.youtube.com/watch?v=_QZuKUO_ziQ)
