@@ -26,7 +26,7 @@ They all have excellent documentation to follow along. With computer graphics, y
 *  Digital marketing
 
 You can integrate video, motion, images, speeches in your project.
-
+[Free course](https://www.coursera.org/specializations/ui-ux-design)
 ## 2.  Web development 
 
 You can start by learning :
