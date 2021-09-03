@@ -144,10 +144,10 @@ Again, networking is a core required skills before jumping into this.
 
 Learn: 
 
-Amazon AWS 
-Microsoft Azure
-Google cloud 
-VMware NSX 
-Cisco ACI/ONE
+* Amazon AWS 
+* Microsoft Azure
+* Google cloud 
+* VMware NSX 
+* Cisco ACI/ONE
 
 [Learn Free](https://www.coursera.org/specializations/cloud-computing)
