@@ -1,8 +1,8 @@
-Welcome to the Introduction-to-the-tech-world wiki!
+# Welcome to the Introduction-to-the-tech-world wiki!
 If you are new into tech or looking for learning resources to start your journey. This short thread Thread will introduce you to different fields. Even if you  are not from a tech background. Tech is decentralised now, and skills acquisition is at the center of it.
 
 
-# 1. Computer Graphic Design 
+## 1. Computer Graphic Design 
 
 With this skill, you can build amazing User Interface and User Experience (UI/UX) projects.
 
@@ -15,7 +15,7 @@ You can start practicing with:
 
 They all have excellent documentation to follow along.
 
-2. With computer graphics, you can build visually appealing prototypes for:
+## 2. With computer graphics, you can build visually appealing prototypes for:
 
 1. Website 
 2. Mobile apps
@@ -26,7 +26,7 @@ They all have excellent documentation to follow along.
 
 You can integrate video, motion, images, speeches in your project.
 
-3.  Web development 
+## 3.  Web development 
 
 You can start by learning :
 
@@ -45,7 +45,7 @@ https://developer.mozilla.org/en-US/docs/Learn
 #HTML #javascript
 
 
-4. Web development Backend(BE)
+## 4. Web development Backend(BE)
 
 With BE, you build the behind the scene functions and algorithms that communicate with the front end. 
 
@@ -60,7 +60,7 @@ Choose any and start, there are many out there.
 7. ExpressJS
 
 
-5. Adroid App Development 
+## 5. Android App Development 
 
 Learn: 
 1. #Java or #Kotlin (native)
@@ -76,7 +76,7 @@ https://developer.android.com/studio
 Excellent documentation and support.
 
 
-6. Apple app Development 
+## 6. Apple app Development 
 
 First, familiarise yourself with Xcode then learn: 
 
@@ -87,7 +87,7 @@ Preferably learn Swift.
 Learning resources: https://developer.apple.com/library/archive/referencelibrary/GettingStarted/DevelopiOSAppsSwift/
 
 
-7. Computer networking
+## 7. Computer networking
 
 It’s imperative to start with: 
 
@@ -97,7 +97,7 @@ CompTIA or Juniper.
 In this, you will learn basic networking concepts including (routing, switching, voice, wireless, security and datacentre). 
 
 
-8. Cybersecurity
+## 8. Cybersecurity
 
 You must have a solid foundation on computer networking to understand cybersecurity properly.
 
@@ -109,7 +109,7 @@ You must have a solid foundation on computer networking to understand cybersecur
 3. Ethical hacking
 
 
-9. Machine Learning (ML) & Artificial Intelligence (AI).
+## 9. Machine Learning (ML) & Artificial Intelligence (AI).
 
 What to learn: 
 1. Algebra 
@@ -126,7 +126,7 @@ Numpy
 Matplotlib 
 (Un)Supervised algorithms
 
-10. Cloud Computing & Virtualisation 
+## 10. Cloud Computing & Virtualisation 
 
 Again, networking is a core required skills before jumping into this. 
 
