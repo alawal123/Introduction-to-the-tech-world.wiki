@@ -112,8 +112,11 @@ You must have a solid foundation on computer networking to understand cybersecur
 4. Ethical hacking
 
 [Learn Free 1](https://www.futurelearn.com/courses/introduction-to-cyber-security)
+
 [Learn Free 2](https://www.cybrary.it/)
+
 [Learn Free Coursera](https://www.coursera.org/specializations/intro-cyber-security)
+
 ## 8. Machine Learning (ML) & Artificial Intelligence (AI).
 
 What to learn: 
