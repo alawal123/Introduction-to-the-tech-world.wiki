@@ -31,9 +31,9 @@ You can integrate video, motion, images, speeches in your project.
 
 You can start by learning :
 
-1.HTML
-2.CSS 
-3.JavaScript
+1. HTML
+1. CSS 
+1. JavaScript
 
 Learn them serially, don’t skip. They make up the frontend(FE) stack of web development. 
 
@@ -42,6 +42,7 @@ Learning resources from W3school & Mozilla.
 https://w3schools.com
 
 https://developer.mozilla.org/en-US/docs/Learn
+https://www.freecodecamp.org/learn/responsive-web-design/
 
 #HTML #javascript
 
@@ -67,11 +68,11 @@ Learn:
 1. #Java or #Kotlin (native)
 2 Flutter (hybrid) 
 
-Hybrid maintains single code base for publishing apps in #iOS & #android stores.
+Hybrid maintains a single code base for publishing apps in #iOS & #android stores.
 
 Learning resources: 
 
-Dowload android studio
+Download android studio
 
 https://developer.android.com/studio
 Excellent documentation and support.
@@ -121,11 +122,13 @@ What to learn:
 
 #Python has the major libraries to actualise #ML & #AI algorithms. They are:
 
-Pandas
-Scikit 
-Numpy 
-Matplotlib 
-(Un)Supervised algorithms
+* Pandas
+* Scikit 
+* Numpy 
+* Matplotlib 
+* (Un)Supervised algorithms
+
+Resources for ML/AI : [Learn Free](https://www.freecodecamp.org/learn/machine-learning-with-python/)
 
 ## 9. Cloud Computing & Virtualisation 
 
