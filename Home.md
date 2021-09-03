@@ -8,7 +8,7 @@ With this skill, you can build amazing User Interface and User Experience (UI/UX
 
 You can start practicing with: 
 
-1. 1. [Photoshop](https://www.adobe.com/uk/products/photoshop/landpa.html?mv=search&mv=search&sdid=LZ32SYVR&ef_id=CjwKCAjwj8eJBhA5EiwAg3z0mxcRBt0Grsoo8r8fTjpZFWCqnPR3uMfZ-echP_uGwCkiN71MqKZaWBoCE4wQAvD_BwE:G:s&s_kwcid=AL!3085!3!441664375917!e!!g!!photshop!1422699983!58647954911&gclid=CjwKCAjwj8eJBhA5EiwAg3z0mxcRBt0Grsoo8r8fTjpZFWCqnPR3uMfZ-echP_uGwCkiN71MqKZaWBoCE4wQAvD_BwE),
+1.[Photoshop](https://www.adobe.com/uk/products/photoshop/landpa.html?mv=search&mv=search&sdid=LZ32SYVR&ef_id=CjwKCAjwj8eJBhA5EiwAg3z0mxcRBt0Grsoo8r8fTjpZFWCqnPR3uMfZ-echP_uGwCkiN71MqKZaWBoCE4wQAvD_BwE:G:s&s_kwcid=AL!3085!3!441664375917!e!!g!!photshop!1422699983!58647954911&gclid=CjwKCAjwj8eJBhA5EiwAg3z0mxcRBt0Grsoo8r8fTjpZFWCqnPR3uMfZ-echP_uGwCkiN71MqKZaWBoCE4wQAvD_BwE),
 1.  [Illustrator](https://www.adobe.com/uk/products/illustrator.html?mv=search&mv=search&sdid=KCJMVLF6&ef_id=CjwKCAjwj8eJBhA5EiwAg3z0m2ouaHLG1_zB_xyj5GFwwuWczFVjHZwu_JITx3LVM60yXS9Tnj6E5BoCgcUQAvD_BwE:G:s&s_kwcid=AL!3085!3!520876987816!e!!g!!abode%20illustrator!1422699800!59976309550&gclid=CjwKCAjwj8eJBhA5EiwAg3z0m2ouaHLG1_zB_xyj5GFwwuWczFVjHZwu_JITx3LVM60yXS9Tnj6E5BoCgcUQAvD_BwE), 
 1. [AdobeXD](https://www.adobe.com/uk/products/xd.html?sdid=952G4XFG&mv=search&ef_id=CjwKCAjwj8eJBhA5EiwAg3z0m8Xm_52HcBkfyA-oDZAqmXkpJwcOq1VwDUjBVY-2OVC39wBEJJp7AxoCJpcQAvD_BwE:G:s&s_kwcid=AL!3085!3!340616032689!b!!g!!app%20ui%20designer!1642718347!61764056054)
 1. Figma
