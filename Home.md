@@ -136,14 +136,18 @@ What to learn:
 
 Resources for ML/AI : [Learn Free](https://www.freecodecamp.org/learn/machine-learning-with-python/)
 
+[Free learning Coursera](https://www.coursera.org/learn/machine-learning)
+
 ## 9. Cloud Computing & Virtualisation 
 
 Again, networking is a core required skills before jumping into this. 
 
 Learn: 
 
-Amazon AWS
+Amazon AWS 
 Microsoft Azure
 Google cloud 
 VMware NSX 
 Cisco ACI/ONE
+
+[Learn Free](https://www.coursera.org/specializations/cloud-computing)
