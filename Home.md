@@ -42,6 +42,7 @@ Learning resources from W3school & Mozilla.
 https://w3schools.com
 
 https://developer.mozilla.org/en-US/docs/Learn
+
 https://www.freecodecamp.org/learn/responsive-web-design/
 
 #HTML #javascript
