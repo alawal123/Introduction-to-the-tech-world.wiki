@@ -99,6 +99,7 @@ It’s imperative to start with:
 CompTIA or Juniper. 
 
 In this, you will learn basic networking concepts including (routing, switching, voice, wireless, security and datacentre). 
+[Free Course](https://alison.com/course/diploma-in-computer-networking-revised)
 
 
 ## 7. Cybersecurity
