@@ -153,7 +153,7 @@ Learn:
 [Learn Free](https://www.coursera.org/specializations/cloud-computing)
 
 
-10. Programming languages
+## 10. Programming languages
 
 * Python
 * C++
