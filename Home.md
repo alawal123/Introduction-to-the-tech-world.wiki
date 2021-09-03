@@ -2,7 +2,7 @@ Welcome to the Introduction-to-the-tech-world wiki!
 If you are new into tech or looking for learning resources to start your journey. This short thread Thread will introduce you to different fields. Even if you  are not from a tech background. Tech is decentralised now, and skills acquisition is at the center of it.
 
 
-1. Computer Graphic Design 
+# 1. Computer Graphic Design 
 
 With this skill, you can build amazing User Interface and User Experience (UI/UX) projects.
 
