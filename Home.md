@@ -15,12 +15,12 @@ You can start practicing with:
 
 They all have excellent documentation to follow along. With computer graphics, you can build visually appealing prototypes for:
 
-1. Website 
-2. Mobile apps
-3. Advertising companies 
-4. Branding companies 
-5. Fashion & Designers
-6. Digital marketing
+* Website 
+*  Mobile apps
+*  Advertising companies 
+*  Branding companies 
+*  Fashion & Designers
+*  Digital marketing
 
 You can integrate video, motion, images, speeches in your project.
 
