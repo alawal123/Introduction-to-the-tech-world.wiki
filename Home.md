@@ -15,7 +15,7 @@ You can start practicing with:
 
 They all have excellent documentation to follow along.
 
-With computer graphics, you can build visually appealing prototypes for:
+## With computer graphics, you can build visually appealing prototypes for:
 
 1. Website 
 2. Mobile apps
