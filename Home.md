@@ -13,9 +13,7 @@ You can start practicing with:
 3. Sketch 
 4. UXpin
 
-They all have excellent documentation to follow along.
-
-## With computer graphics, you can build visually appealing prototypes for:
+They all have excellent documentation to follow along. With computer graphics, you can build visually appealing prototypes for:
 
 1. Website 
 2. Mobile apps
@@ -26,7 +24,7 @@ They all have excellent documentation to follow along.
 
 You can integrate video, motion, images, speeches in your project.
 
-## 3.  Web development 
+## 2.  Web development 
 
 You can start by learning :
 
@@ -45,7 +43,7 @@ https://developer.mozilla.org/en-US/docs/Learn
 #HTML #javascript
 
 
-## 4. Web development Backend(BE)
+## 3. Web development Backend(BE)
 
 With BE, you build the behind the scene functions and algorithms that communicate with the front end. 
 
@@ -60,7 +58,7 @@ Choose any and start, there are many out there.
 7. ExpressJS
 
 
-## 5. Android App Development 
+## 4. Android App Development 
 
 Learn: 
 1. #Java or #Kotlin (native)
@@ -76,7 +74,7 @@ https://developer.android.com/studio
 Excellent documentation and support.
 
 
-## 6. Apple app Development 
+## 5. Apple app Development 
 
 First, familiarise yourself with Xcode then learn: 
 
@@ -87,7 +85,7 @@ Preferably learn Swift.
 Learning resources: https://developer.apple.com/library/archive/referencelibrary/GettingStarted/DevelopiOSAppsSwift/
 
 
-## 7. Computer networking
+## 6. Computer networking
 
 It’s imperative to start with: 
 
@@ -97,7 +95,7 @@ CompTIA or Juniper.
 In this, you will learn basic networking concepts including (routing, switching, voice, wireless, security and datacentre). 
 
 
-## 8. Cybersecurity
+## 7. Cybersecurity
 
 You must have a solid foundation on computer networking to understand cybersecurity properly.
 
@@ -109,7 +107,7 @@ You must have a solid foundation on computer networking to understand cybersecur
 3. Ethical hacking
 
 
-## 9. Machine Learning (ML) & Artificial Intelligence (AI).
+## 8. Machine Learning (ML) & Artificial Intelligence (AI).
 
 What to learn: 
 1. Algebra 
@@ -126,7 +124,7 @@ Numpy
 Matplotlib 
 (Un)Supervised algorithms
 
-## 10. Cloud Computing & Virtualisation 
+## 9. Cloud Computing & Virtualisation 
 
 Again, networking is a core required skills before jumping into this. 
 
