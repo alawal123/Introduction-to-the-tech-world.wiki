@@ -8,10 +8,10 @@ With this skill, you can build amazing User Interface and User Experience (UI/UX
 
 You can start practicing with: 
 
-1.Adobe XD, photoshop, Illustrator. 
-2. Figma
-3. Sketch 
-4. UXpin
+1. 1.Adobe XD, photoshop, Illustrator. 
+1. 2. Figma
+1. 3. Sketch 
+1. 4. UXpin
 
 They all have excellent documentation to follow along. With computer graphics, you can build visually appealing prototypes for:
 
