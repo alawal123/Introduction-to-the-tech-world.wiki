@@ -151,3 +151,19 @@ Learn:
 * Cisco ACI/ONE
 
 [Learn Free](https://www.coursera.org/specializations/cloud-computing)
+
+
+10. Programming languages
+
+* Python
+* C++
+* C#
+* Java
+* Kotlin
+* Javascript
+* Typescript
+* PHP
+* Swift
+* Objective C
+* Go
+* R
